@@ -6,7 +6,7 @@
     <description>Jest to cykl audycji popularyzujący naukę na antenie RDC. Trzygodzinna opowieść „z innej planety”. Nasze studio odwiedzają goście – najczęściej naukowcy. Prowadzimy też Radiowy Instytut Badań Akustycznych, w którym rozkładamy dźwięk na czynniki pierwsze. Natomiast w ostatniej godzinie rozwiązujemy kryminalną zagadkę lateralną. Zaprasza Łukasz Badowski.</description>
     <language>pl</language>
     <atom:link href="https://www.sulmar.pl/rdc-z-innej-planety-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 24 Nov 2026 12:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0100</lastBuildDate>
     <generator>rdc-podcast-feed</generator>
     <itunes:author>Polskie Radio RDC</itunes:author>
     <itunes:summary>Jest to cykl audycji popularyzujący naukę na antenie RDC. Trzygodzinna opowieść „z innej planety”. Nasze studio odwiedzają goście – najczęściej naukowcy. Prowadzimy też Radiowy Instytut Badań Akustycznych, w którym rozkładamy dźwięk na czynniki pierwsze. Natomiast w ostatniej godzinie rozwiązujemy kryminalną zagadkę lateralną. Zaprasza Łukasz Badowski.</itunes:summary>
@@ -20,6 +20,46 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Zagadka lateralna</title>
+      <link>https://www.rdc.pl/podcast/z-innej-planety_fY7TF0S0caRGGuoABNJe?episode=cUFdAkFmONWwxYIh5eiP</link>
+      <guid isPermaLink="false">cUFdAkFmONWwxYIh5eiP</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
+      <description>&lt;p&gt;Ponieważ za oknem zimno, a dnie coraz krótsze – myśl niesie nas do krajów odległych… albo przynajmniej cieplejszych!&lt;/p&gt;
+&lt;p&gt;I stąd dzisiejsza zagadka lateralna.&lt;/p&gt;
+&lt;p&gt;Sztuczna inteligencja dostała za zadanie zilustrować grafikami sześć państw z całego świata… i wywiązała się z tego, tak jak widać na załączonym obrazku. Na wszelki wypadek dodaliśmy też litery od A do F, żeby Państwo mogli się zorientować co i jak.&lt;/p&gt;
+&lt;p&gt;Po godzinie 21 uruchomimy nasz telefon – 22 645 90 90 (to tak dla przypomnienia) – a Państwo mogą wtedy dzwonić i zgadywać!&lt;/p&gt;
+&lt;p&gt;Pozdrawiamy!&lt;/p&gt;
+&lt;p&gt;&lt;img alt="" src="https://www.rdc.pl/brepo/panel_repo/2026/12/01/z4dcrb/contain-1000-1000-max-2026-12-01-panstwa-swiata.png" style="width: 100%;"/&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Ponieważ za oknem zimno, a dnie coraz krótsze – myśl niesie nas do krajów odległych… albo przynajmniej cieplejszych!&lt;/p&gt;
+&lt;p&gt;I stąd dzisiejsza zagadka lateralna.&lt;/p&gt;
+&lt;p&gt;Sztuczna inteligencja dostała za zadanie zilustrować grafikami sześć państw z całego świata… i wywiązała się z tego, tak jak widać na załączonym obrazku. Na wszelki wypadek dodaliśmy też litery od A do F, żeby Państwo mogli się zorientować co i jak.&lt;/p&gt;
+&lt;p&gt;Po godzinie 21 uruchomimy nasz telefon – 22 645 90 90 (to tak dla przypomnienia) – a Państwo mogą wtedy dzwonić i zgadywać!&lt;/p&gt;
+&lt;p&gt;Pozdrawiamy!&lt;/p&gt;
+&lt;p&gt;&lt;img alt="" src="https://www.rdc.pl/brepo/panel_repo/2026/12/01/z4dcrb/contain-1000-1000-max-2026-12-01-panstwa-swiata.png" style="width: 100%;"/&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.rdc.pl/brepo/panel_repo/2026/12/01/j8x5qw/zagadka-112.mp3" length="74952008" type="audio/mpeg" />
+      <itunes:duration>00:52:03</itunes:duration>
+      <itunes:author>Łukasz Badowski</itunes:author>
+      <itunes:image href="https://www.rdc.pl/brepo/panel_repo/2026/12/01/z4dcrb/anchor_photo_front_1200x630_2026-12-01-panstwa-swiata.png" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>O nowej metodzie nanoszenia różnego rodzaju cząsteczek na powierzchnie materiałów</title>
+      <link>https://www.rdc.pl/podcast/z-innej-planety_fY7TF0S0caRGGuoABNJe?episode=7WOGo1irFv0AXfpmQDaP</link>
+      <guid isPermaLink="false">7WOGo1irFv0AXfpmQDaP</guid>
+      <pubDate>Tue, 01 Dec 2026 11:59:59 +0100</pubDate>
+      <description>&lt;p&gt;Na Uniwersytecie Jagiellońskim opracowano nową metodę nanoszenia różnego rodzaju cząsteczek na powierzchnie materiałów - z zachowaniem warunków najwyższej czystości i niezwykłej precyzji.&lt;/p&gt;
+&lt;p&gt;Gość: dr Łukasz Bodek z Zakładu Fizyki Nanostruktur i Nanotechnologii Wydziału Fizyki Uniwersytetu Jagiellońskiego.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Na Uniwersytecie Jagiellońskim opracowano nową metodę nanoszenia różnego rodzaju cząsteczek na powierzchnie materiałów - z zachowaniem warunków najwyższej czystości i niezwykłej precyzji.&lt;/p&gt;
+&lt;p&gt;Gość: dr Łukasz Bodek z Zakładu Fizyki Nanostruktur i Nanotechnologii Wydziału Fizyki Uniwersytetu Jagiellońskiego.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.rdc.pl/brepo/panel_repo/2026/12/01/xydekn/z-innej-planety-112.mp3" length="72585515" type="audio/mpeg" />
+      <itunes:duration>00:50:24</itunes:duration>
+      <itunes:author>Łukasz Badowski</itunes:author>
+      <itunes:image href="https://www.rdc.pl/brepo/panel_repo/2025/05/20/2nw5rh/anchor_photo_front_1200x630_mikrofon-rdc-1.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Zagadka lateralna</title>
       <link>https://www.rdc.pl/podcast/z-innej-planety_fY7TF0S0caRGGuoABNJe?episode=PfIBxNamPuOBwzrlMC3x</link>
