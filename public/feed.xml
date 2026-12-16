@@ -6,7 +6,7 @@
     <description>Jest to cykl audycji popularyzujący naukę na antenie RDC. Trzygodzinna opowieść „z innej planety”. Nasze studio odwiedzają goście – najczęściej naukowcy. Prowadzimy też Radiowy Instytut Badań Akustycznych, w którym rozkładamy dźwięk na czynniki pierwsze. Natomiast w ostatniej godzinie rozwiązujemy kryminalną zagadkę lateralną. Zaprasza Łukasz Badowski.</description>
     <language>pl</language>
     <atom:link href="https://www.sulmar.pl/rdc-z-innej-planety-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0100</lastBuildDate>
     <generator>rdc-podcast-feed</generator>
     <itunes:author>Polskie Radio RDC</itunes:author>
     <itunes:summary>Jest to cykl audycji popularyzujący naukę na antenie RDC. Trzygodzinna opowieść „z innej planety”. Nasze studio odwiedzają goście – najczęściej naukowcy. Prowadzimy też Radiowy Instytut Badań Akustycznych, w którym rozkładamy dźwięk na czynniki pierwsze. Natomiast w ostatniej godzinie rozwiązujemy kryminalną zagadkę lateralną. Zaprasza Łukasz Badowski.</itunes:summary>
@@ -20,6 +20,76 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Zagadka lateralna</title>
+      <link>https://www.rdc.pl/podcast/z-innej-planety_fY7TF0S0caRGGuoABNJe?episode=rvD3meFiK5Jz5nFyPaw4</link>
+      <guid isPermaLink="false">rvD3meFiK5Jz5nFyPaw4</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <description>&lt;p&gt;Dzisiejsza zagadka lateralna jest ostatnią przed tradycyjną przerwą świąteczną. Audycje na żywo powrócą po Nowym Roku, a do tego czasu musi Państwo jakoś przetrwać sami… Być może dojdzie i do tego nawet, że trzeba będzie myśleć lateralnie, i to samotrzeć!&lt;/p&gt;
+&lt;p&gt;Póki co Tresowana Sztuczna Inteligencja proponuje Państwu sześć ilustracji pod wspólnym motywem BOŻONARODZENIOWYM. W miksie są elementy kultury wyższej oraz popkultury. Wszystko to, czego w Wigilię nie powinno zabraknąć…&lt;/p&gt;
+&lt;p&gt;Oczywiście po godzinie 21:00 uruchomimy telefon, którego numer to 22 645 90 90 - i zaczniemy czekać na Państwa odpowiedzi.&lt;/p&gt;
+&lt;p&gt;Powodzenia!&lt;/p&gt;
+&lt;p&gt;&lt;img alt="" src="https://www.rdc.pl/brepo/panel_repo/2026/12/15/h6glrn/contain-1000-1000-max-2026-12-15-swiateczne.png" style="width: 100%;"/&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Dzisiejsza zagadka lateralna jest ostatnią przed tradycyjną przerwą świąteczną. Audycje na żywo powrócą po Nowym Roku, a do tego czasu musi Państwo jakoś przetrwać sami… Być może dojdzie i do tego nawet, że trzeba będzie myśleć lateralnie, i to samotrzeć!&lt;/p&gt;
+&lt;p&gt;Póki co Tresowana Sztuczna Inteligencja proponuje Państwu sześć ilustracji pod wspólnym motywem BOŻONARODZENIOWYM. W miksie są elementy kultury wyższej oraz popkultury. Wszystko to, czego w Wigilię nie powinno zabraknąć…&lt;/p&gt;
+&lt;p&gt;Oczywiście po godzinie 21:00 uruchomimy telefon, którego numer to 22 645 90 90 - i zaczniemy czekać na Państwa odpowiedzi.&lt;/p&gt;
+&lt;p&gt;Powodzenia!&lt;/p&gt;
+&lt;p&gt;&lt;img alt="" src="https://www.rdc.pl/brepo/panel_repo/2026/12/15/h6glrn/contain-1000-1000-max-2026-12-15-swiateczne.png" style="width: 100%;"/&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.rdc.pl/brepo/panel_repo/2026/12/15/q1509e/zagadka-1512.mp3" length="67285932" type="audio/mpeg" />
+      <itunes:duration>00:46:44</itunes:duration>
+      <itunes:author>Łukasz Badowski</itunes:author>
+      <itunes:image href="https://www.rdc.pl/brepo/panel_repo/2026/12/15/h6glrn/anchor_photo_front_1200x630_2026-12-15-swiateczne.png" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Czy z pomocą modelu sztucznej inteligencji Levent Alpöge rozwiązał świętego Graala?</title>
+      <link>https://www.rdc.pl/podcast/z-innej-planety_fY7TF0S0caRGGuoABNJe?episode=CHyW7PXIa5QRA5fOblrb</link>
+      <guid isPermaLink="false">CHyW7PXIa5QRA5fOblrb</guid>
+      <pubDate>Tue, 15 Dec 2026 11:59:59 +0100</pubDate>
+      <description>&lt;p&gt;Od 167 lat jest najważniejszym problemem matematyki. Hipoteza Riemanna. Czy z pomocą modelu sztucznej inteligencji Levent Alpöge rozwiązał świętego Graala?&lt;/p&gt;
+&lt;p&gt;Gość: dr Bartosz Naskręcki z Uniwersytetu im. Adama Mickiewicza w Poznaniu.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Od 167 lat jest najważniejszym problemem matematyki. Hipoteza Riemanna. Czy z pomocą modelu sztucznej inteligencji Levent Alpöge rozwiązał świętego Graala?&lt;/p&gt;
+&lt;p&gt;Gość: dr Bartosz Naskręcki z Uniwersytetu im. Adama Mickiewicza w Poznaniu.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.rdc.pl/brepo/panel_repo/2026/12/15/a54on1/z-innej-planety-1512.mp3" length="60539351" type="audio/mpeg" />
+      <itunes:duration>00:42:02</itunes:duration>
+      <itunes:author>Łukasz Badowski</itunes:author>
+      <itunes:image href="https://www.rdc.pl/brepo/panel_repo/2025/05/20/2nw5rh/anchor_photo_front_1200x630_mikrofon-rdc-1.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Zagadka lateralna</title>
+      <link>https://www.rdc.pl/podcast/z-innej-planety_fY7TF0S0caRGGuoABNJe?episode=GZJaDyF98jahmiWAs8lH</link>
+      <guid isPermaLink="false">GZJaDyF98jahmiWAs8lH</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0100</pubDate>
+      <description>&lt;p&gt;W kolejnej godzinie naszych umysłowych rozrywek – tym razem spod znaku zagadek lateralnych – utrzymujemy nastrój kosmiczno-astronomiczny. I takie też zadanie – utrzymania owego kosmicznego nastroju – otrzymała nasz tresowana sztuczna inteligencja. Wynikiem owego zadania jest sześć ilustracji, oznaczonych dla Państwa wygody literami od A do F. A treść tychże ilustracji nawiązuje do postaci, miejsc oraz projektów kluczowych dla eksploracji kosmosu.  No i teraz wszystko w Państwa rękach… i telefonach oczywiście! Kiedy tylko odczytamy zagadkę na antenie, należy zadzwonić do nas pod numer telefonu 22 645 90 90 i odgadnąć, jakie hasło kryje się pod wybraną uprzednio literą.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://www.rdc.pl/brepo/panel_repo/2026/12/08/oz51ku/contain-1500-1500-max-2026-12-08-eksploracja-kosmosu1.png"/&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;W kolejnej godzinie naszych umysłowych rozrywek – tym razem spod znaku zagadek lateralnych – utrzymujemy nastrój kosmiczno-astronomiczny. I takie też zadanie – utrzymania owego kosmicznego nastroju – otrzymała nasz tresowana sztuczna inteligencja. Wynikiem owego zadania jest sześć ilustracji, oznaczonych dla Państwa wygody literami od A do F. A treść tychże ilustracji nawiązuje do postaci, miejsc oraz projektów kluczowych dla eksploracji kosmosu.  No i teraz wszystko w Państwa rękach… i telefonach oczywiście! Kiedy tylko odczytamy zagadkę na antenie, należy zadzwonić do nas pod numer telefonu 22 645 90 90 i odgadnąć, jakie hasło kryje się pod wybraną uprzednio literą.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://www.rdc.pl/brepo/panel_repo/2026/12/08/oz51ku/contain-1500-1500-max-2026-12-08-eksploracja-kosmosu1.png"/&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.rdc.pl/brepo/panel_repo/2026/12/09/iyw5yj/zagadka-8-grudzien-2026-21-06-52.mp3" length="4870568" type="audio/mpeg" />
+      <itunes:duration>00:02:32</itunes:duration>
+      <itunes:author>Łukasz Badowski</itunes:author>
+      <itunes:image href="https://www.rdc.pl/uploaded_images/social_1660854394_rdc-nowe-logo-kolor-rgb.png" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Czwarty zbiór danych misji Gaia</title>
+      <link>https://www.rdc.pl/podcast/z-innej-planety_fY7TF0S0caRGGuoABNJe?episode=EO1n5cbznr6rjNzl1Nlx</link>
+      <guid isPermaLink="false">EO1n5cbznr6rjNzl1Nlx</guid>
+      <pubDate>Tue, 08 Dec 2026 11:59:59 +0100</pubDate>
+      <description>&lt;p&gt;3 miliardy obiektów na mapie nieba, 23 nowe uśpione czarne dziury, czy tysiące nowych egzoplanet. Europejska Agencja Kosmiczna udostępniła czwarty zbiór danych misji Gaia, największy w jej historii. &lt;/p&gt;
+&lt;p&gt;Gościem audycji był prof. Łukasz Wyrzykowski, Obserwatorium Astronomiczne UW, Narodowe Centrum Badań Jądrowych.&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;3 miliardy obiektów na mapie nieba, 23 nowe uśpione czarne dziury, czy tysiące nowych egzoplanet. Europejska Agencja Kosmiczna udostępniła czwarty zbiór danych misji Gaia, największy w jej historii. &lt;/p&gt;
+&lt;p&gt;Gościem audycji był prof. Łukasz Wyrzykowski, Obserwatorium Astronomiczne UW, Narodowe Centrum Badań Jądrowych.&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.rdc.pl/brepo/panel_repo/2026/12/09/ijnok2/z-innej-planety-8-grudzien-2026-20-09-45.mp3" length="211558656" type="audio/mpeg" />
+      <itunes:duration>01:50:11</itunes:duration>
+      <itunes:author>Łukasz Badowski</itunes:author>
+      <itunes:image href="https://www.rdc.pl/brepo/panel_repo/2025/05/20/2nw5rh/anchor_photo_front_1200x630_mikrofon-rdc-1.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Zagadka lateralna</title>
       <link>https://www.rdc.pl/podcast/z-innej-planety_fY7TF0S0caRGGuoABNJe?episode=cUFdAkFmONWwxYIh5eiP</link>
