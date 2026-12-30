@@ -6,7 +6,7 @@
     <description>Jest to cykl audycji popularyzujący naukę na antenie RDC. Trzygodzinna opowieść „z innej planety”. Nasze studio odwiedzają goście – najczęściej naukowcy. Prowadzimy też Radiowy Instytut Badań Akustycznych, w którym rozkładamy dźwięk na czynniki pierwsze. Natomiast w ostatniej godzinie rozwiązujemy kryminalną zagadkę lateralną. Zaprasza Łukasz Badowski.</description>
     <language>pl</language>
     <atom:link href="https://www.sulmar.pl/rdc-z-innej-planety-rss/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 12:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0100</lastBuildDate>
     <generator>rdc-podcast-feed</generator>
     <itunes:author>Polskie Radio RDC</itunes:author>
     <itunes:summary>Jest to cykl audycji popularyzujący naukę na antenie RDC. Trzygodzinna opowieść „z innej planety”. Nasze studio odwiedzają goście – najczęściej naukowcy. Prowadzimy też Radiowy Instytut Badań Akustycznych, w którym rozkładamy dźwięk na czynniki pierwsze. Natomiast w ostatniej godzinie rozwiązujemy kryminalną zagadkę lateralną. Zaprasza Łukasz Badowski.</itunes:summary>
@@ -20,6 +20,50 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>O odkryciu dr Emily Peppers</title>
+      <link>https://www.rdc.pl/podcast/z-innej-planety_fY7TF0S0caRGGuoABNJe?episode=kjxgPE6WZ0XZJ3KLzXn7</link>
+      <guid isPermaLink="false">kjxgPE6WZ0XZJ3KLzXn7</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <description>&lt;p&gt;Dr Emily Peppers odkryła, że wynalazcą strun oplecionych metalowym drutem jest Olbrycht Górecki - polsko-litewski szlachcic związany z dworem Bogusława Radziwiłła. Opisała to w &lt;a href="https://brill.com/downloadpdf/display/title/72380.pdf"&gt;książce "Early Modern Musical Innovation: The Hidden History of Olbrycht Górecki"&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.rdc.pl/podcast/z-innej-planety_fY7TF0S0caRGGuoABNJe?episode=kjxgPE6WZ0XZJ3KLzXn7"&gt;For those of you English-speaking listeners, who are interested in the life and invention of Olbrycht Górecki, as portrayed by dr Emily Peppers in her book, there is English version of this podcast  available without overdubbed Polish translation. &lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Dr Emily Peppers odkryła, że wynalazcą strun oplecionych metalowym drutem jest Olbrycht Górecki - polsko-litewski szlachcic związany z dworem Bogusława Radziwiłła. Opisała to w &lt;a href="https://brill.com/downloadpdf/display/title/72380.pdf"&gt;książce "Early Modern Musical Innovation: The Hidden History of Olbrycht Górecki"&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.rdc.pl/podcast/z-innej-planety_fY7TF0S0caRGGuoABNJe?episode=kjxgPE6WZ0XZJ3KLzXn7"&gt;For those of you English-speaking listeners, who are interested in the life and invention of Olbrycht Górecki, as portrayed by dr Emily Peppers in her book, there is English version of this podcast  available without overdubbed Polish translation. &lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.rdc.pl/brepo/panel_repo/2026/12/22/qlbge8/2026-12-29-zip-dr-emily-peppers-o-olbrychcie-gorec.mp3" length="59714880" type="audio/mpeg" />
+      <itunes:duration>00:38:54</itunes:duration>
+      <itunes:author>Łukasz Badowski</itunes:author>
+      <itunes:image href="https://www.rdc.pl/brepo/panel_repo/2025/05/20/2nw5rh/anchor_photo_front_1200x630_mikrofon-rdc-1.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>O "świerkocenie"</title>
+      <link>https://www.rdc.pl/podcast/z-innej-planety_fY7TF0S0caRGGuoABNJe?episode=D0JkSB6PFUbwKBRAgoxq</link>
+      <guid isPermaLink="false">D0JkSB6PFUbwKBRAgoxq</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <description>&lt;p&gt;Gościem audycji był dr Tomasz Związek, historyk środowiska związany z Instytutem Geografii i Przestrzennego Zagospodarowania im. Stanisława Leszczyckiego PAN. &lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Gościem audycji był dr Tomasz Związek, historyk środowiska związany z Instytutem Geografii i Przestrzennego Zagospodarowania im. Stanisława Leszczyckiego PAN. &lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.rdc.pl/brepo/panel_repo/2026/12/28/c5e6fn/z-innej-planety-2-25-grudzien-2026-15-06-27.mp3" length="92461824" type="audio/mpeg" />
+      <itunes:duration>00:48:09</itunes:duration>
+      <itunes:author>Łukasz Badowski</itunes:author>
+      <itunes:image href="https://www.rdc.pl/brepo/panel_repo/2025/05/20/2nw5rh/anchor_photo_front_1200x630_mikrofon-rdc-1.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>O czym "mówią" rzeźby sakralne?</title>
+      <link>https://www.rdc.pl/podcast/z-innej-planety_fY7TF0S0caRGGuoABNJe?episode=eoGbAs23Qemj5YPFEymq</link>
+      <guid isPermaLink="false">eoGbAs23Qemj5YPFEymq</guid>
+      <pubDate>Fri, 25 Dec 2026 11:59:59 +0100</pubDate>
+      <description>&lt;p&gt;O gestach rytualnych w przestrzeni publicznej prof. UAM dr hab. Joanna Puppel-Wobalis – językoznawczyni i badaczka komunikacji, związana z Uniwersytetem im. Adama Mickiewicza w Poznaniu i Zakładem Ekolingwistyki i Komunikologii na Wydziale Neofilologii. &lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;O gestach rytualnych w przestrzeni publicznej prof. UAM dr hab. Joanna Puppel-Wobalis – językoznawczyni i badaczka komunikacji, związana z Uniwersytetem im. Adama Mickiewicza w Poznaniu i Zakładem Ekolingwistyki i Komunikologii na Wydziale Neofilologii. &lt;/p&gt;</content:encoded>
+      <enclosure url="https://www.rdc.pl/brepo/panel_repo/2026/12/28/n6kuf1/z-innej-planety-1-25-grudzien-2026-14-06-45.mp3" length="102113280" type="audio/mpeg" />
+      <itunes:duration>00:53:11</itunes:duration>
+      <itunes:author>Łukasz Badowski</itunes:author>
+      <itunes:image href="https://www.rdc.pl/brepo/panel_repo/2025/05/20/2nw5rh/anchor_photo_front_1200x630_mikrofon-rdc-1.jpg" />
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>O instytucji kolędy</title>
       <link>https://www.rdc.pl/podcast/z-innej-planety_fY7TF0S0caRGGuoABNJe?episode=DazZucGJY3KUQF6eIsyi</link>
